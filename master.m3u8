@@ -10,13 +10,13 @@ https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u
 #EXTINF:-1,Ural1
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_URAL1/variant.m3u8?version=2
 #EXTINF:-1,Урал 24
-https://live.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 #EXTINF:-1,Россия 24 Челябинск
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA24_URAL_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Россия 24 Челябинск
-https://live.smotrim.ru/vgtrk/chelyabinsk/russia24-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia24-sd/index.m3u8
 #EXTINF:-1,Россия 24
-http://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
 #EXTINF:-1,Мир 24
 https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1,РБК
@@ -62,7 +62,7 @@ http://hubtv.ru/index.php?stream=aHR0cHM6Ly9mbHVzc29uaWMubWtwbmV0LnJ1L3R2LTMxOWN
 #EXTINF:-1,Ключ
 http://hubtv.ru/index.php?stream=aHR0cDovL2hsczEyNy5mcmVlb3R0LnRvcDo4MDgwL0tsdWNoL21vbm8ubTN1OA==
 #EXTINF:-1,Смотрим 100% Факты
-https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
+https://stream.smotrim.ru/fasttv_hls/fasttv06/playlist_3.m3u8
 #EXTINF:-1 start-id=219,НТВ Стиль HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
 #EXTVLCOPT:http-referrer=https://start.ru/
@@ -112,13 +112,13 @@ https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-8733-0-str
 #EXTINF:-1,365 Дней
 https://stream8.cinerama.uz/1242/playlist.m3u8
 #EXTINF:-1,Смотрим 100% Праздник
-https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+https://stream.smotrim.ru/fasttv_hls/fasttv04/playlist_3.m3u8
 #EXTINF:-1 start-id=117,Сарафан
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
 #EXTVLCOPT:http-referrer=https://start.ru/
 https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-117-0-str26631272-5-3119732613-1784598887-e128-WrSSCS_-XU1DQinsmLP9UFpokeZWXf8kVcyOKYOwh7c/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
 #EXTINF:-1,Смотрим 100% Классика
-https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+https://stream.smotrim.ru/fasttv_hls/fasttv03/playlist_3.m3u8
 #EXTINF:-1 start-id=4985,Мосфильм. Золотая Коллекция
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
 #EXTVLCOPT:http-referrer=https://start.ru/
@@ -158,7 +158,7 @@ https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1,Россия 1 (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_URAL_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Россия 1 (+2)
-https://live.smotrim.ru/vgtrk/chelyabinsk/russia1-sd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia1-sd/index.m3u8
 #EXTINF:-1,Россия 1 HD
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+1) HD
@@ -192,7 +192,7 @@ https://live.smotrim.ru/vgtrk/7/kultura-hd/index.m3u8
 #EXTINF:-1,Домашний (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R04_OTT_DOM_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Смотрим 100% Любовь
-https://stream.smotrim.ru/hls/fasttv01/playlist_3.m3u8
+https://stream.smotrim.ru/fasttv_hls/fasttv01/playlist_3.m3u8
 #EXTINF:-1 start-id=326,Русский роман
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
 #EXTVLCOPT:http-referrer=https://start.ru/
@@ -282,7 +282,7 @@ https://cdn2.ntv.ru/ntv0_hd/playlist.m3u8
 #EXTINF:-1,НТВ Право
 https://cdn.ntv.ru/th_pravo/index.m3u8
 #EXTINF:-1,Смотрим 100% Мужское
-https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
+https://stream.smotrim.ru/fasttv_hls/fasttv02/playlist_3.m3u8
 #EXTINF:-1 start-id=3143,НТВ Хит HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
 #EXTVLCOPT:http-referrer=https://start.ru/
@@ -374,7 +374,7 @@ https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_KARUSEL_CHEL/variant.m
 #EXTINF:-1,Солнце (+2)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/variant.m3u8?version=2
 #EXTINF:-1,Смотрим 100% Детское
-https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
+https://stream.smotrim.ru/fasttv_hls/fasttv05/playlist_3.m3u8
 #EXTINF:-1,Неизвестная Планета
 http://stitch.teletarget.ru/vintera/neplaneta/index.m3u8
 #EXTINF:-1,Terra Incognita
