@@ -10,11 +10,11 @@ https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u
 #EXTINF:-1,Ural1
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_URAL1/variant.m3u8?version=2
 #EXTINF:-1,Урал 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 #EXTINF:-1,Россия 24 Челябинск
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA24_URAL_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Россия 24 Челябинск
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/russia24-sd/index.m3u8
+https://live.smotrim.ru/vgtrk/chelyabinsk/russia24-sd/index.m3u8
 #EXTINF:-1,Россия 24
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/index.m3u8
 #EXTINF:-1,Мир 24
@@ -158,37 +158,37 @@ https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1,Россия 1 (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_URAL_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Россия 1 (+2)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/russia1-sd/index.m3u8
+https://live.smotrim.ru/vgtrk/chelyabinsk/russia1-sd/index.m3u8
 #EXTINF:-1,Россия 1 HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+1) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/1/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/1/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+2) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/2/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+3) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/3/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/3/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+4) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/4/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+5) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/5/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/5/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+6) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/6/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/6/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+7) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/7/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/7/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+8) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/8/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+9) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/9/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8
 #EXTINF:-1,Россия К (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_URAL_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Россия К HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/kultura-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1,Россия К (+2) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/kultura-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
 #EXTINF:-1,Россия К (+4) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/kultura-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
 #EXTINF:-1,Россия К (+7) HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/7/kultura-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/7/kultura-hd/index.m3u8
 #EXTINF:-1,Домашний (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R04_OTT_DOM_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Смотрим 100% Любовь
@@ -446,7 +446,7 @@ http://live-3.otcnet.ru/sportivny/playlist.m3u8
 #EXTINF:-1,Киноменю
 http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1,Радио России Челябинск
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/radio_russia/index.m3u8
+https://live.smotrim.ru/vgtrk/chelyabinsk/radio_russia/index.m3u8
 #EXTINF:-1,Радио России
 https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps
 #EXTINF:-1,Радио Маяк
