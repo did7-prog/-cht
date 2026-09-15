@@ -119,6 +119,8 @@ https://stream.smotrim.ru/fasttv_hls/fasttv04/playlist_3.m3u8
 https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-117-0-str26631272-5-3119732613-1784598887-e128-WrSSCS_-XU1DQinsmLP9UFpokeZWXf8kVcyOKYOwh7c/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
 #EXTINF:-1,Смотрим 100% Классика
 https://stream.smotrim.ru/fasttv_hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1,BCU СССР HD
+https://tinyurl.com/2ans6kp3
 #EXTINF:-1 start-id=4985,Мосфильм. Золотая Коллекция
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
 #EXTVLCOPT:http-referrer=https://start.ru/
