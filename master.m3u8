@@ -50,6 +50,8 @@ http://kino-1.catcast.tv/content/37739/index.m3u8
 #EXTVLCOPT:http-referrer=https://start.ru/
 https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-8361-0-str26631272-5-3119732613-1784598858-e128-o-jjNsi90hE3QQk6m44fjUMHciPzVYCDuQviY4Fyi8E/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
 #EXTINF:-1,Усадьба
+http://stream.mcquack.net/211/index.m3u8
+#EXTINF:-1,Усадьба
 https://stream8.cinerama.uz/1427/playlist.m3u8
 #EXTINF:-1,Загородный
 https://stream8.cinerama.uz/1044/playlist.m3u8
