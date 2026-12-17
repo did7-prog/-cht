@@ -26,139 +26,106 @@ https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 #EXTINF:-1,ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 #EXTINF:-1,Соловьёв Live
-https://stream.smotrim.ru/hls/solovievlive/playlist_6.m3u8
+https://stream.smotrim.ru/hls/solovievlive/playlist_5.m3u8
 #EXTINF:-1,RTД
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 #EXTINF:-1,Союзный
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
-#EXTINF:-1,RTVi
-http://hubtv.ru/index.php?stream=aHR0cHM6Ly9zNzAzNzguY2RuLm5nZW5peC5uZXQvcnR2aS9pbmRleC5tM3U4
+#EXTINF:-1,Мы
+http://hubtv.ru/index.php?stream=aHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9lZTQzMTY1MDczOGE1OTQxMTljMzUxNmNlZGE3Mjc3NS9pbmRleC5tM3U4P3M9SDBWOUIzX3VZUDRXOXlyWE1PN25CUSZlPTIwODc4NjQ2MjEmc2NoZW1lPWh0dHBz
 #EXTINF:-1,Euronews RU
-https://stream8.cinerama.uz/1024/playlist.m3u8
+http://hubtv.ru/index.php?stream=aHR0cDovLzkxLjIwNS4xOTYuNzo4MDAwL3BsYXkvYTAweA==
 #EXTINF:-1,DW RU
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1,Настоящее время
 https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/playlist.m3u8
+
 #EXTINF:-1,Музыка 1 Int
 http://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1,Музыка 2 Int
 http://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1,Музыка Кино Int
 http://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:-1 start-id=8361,Усадьба HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-8361-0-str26631272-5-3119732613-1784598858-e128-o-jjNsi90hE3QQk6m44fjUMHciPzVYCDuQviY4Fyi8E/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
+
 #EXTINF:-1,Усадьба
-http://stream.mcquack.net/211/index.m3u8
-#EXTINF:-1,Усадьба
-https://stream8.cinerama.uz/1427/playlist.m3u8
+http://hubtv.ru/index.php?stream=aHR0cDovL2FyYml0ZXIuYm9sc2hvZS50di8/cGF0aD1zdHJlYW1pbmcvdXNhZGJhLzcxL3R2cmVjL3BsYXlsaXN0Lm0zdTgmJndtc0F1dGhTaWduPWMyVnlkbVZ5WDNScGJXVTlNVEl2TVRZdk1qQXlOaUE0T2pRMU9qRTJJRkJOSm1oaGMyaGZkbUZzZFdVOU4zcFZiRzUyVUdsc2MxQm5XRVJHZUZsaVFrbzVVVDA5Sm5aaGJHbGtiV2x1ZFhSbGN6MDNNakFtYVdROU56YzM=
 #EXTINF:-1,Загородный
-https://stream8.cinerama.uz/1044/playlist.m3u8
+http://cdntv.online/hls/k9nmfxjv5wyr/331.m3u8
 #EXTINF:-1,Загородный Int
 http://hubtv.ru/index.php?stream=aHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS80MDY5NzNjNzJlOWQwNDQ5ZmVlZjA1ZWY3ODExYWQwMS9pbmRleC5tM3U4P3M9ZkdGODByWDlRb2hJSml6bWpkNHBOdyZlPTIwNzQyMDkyMTkmc2NoZW1lPWh0dHBz
 #EXTINF:-1,Загородная жизнь
 http://timeshift.arpinet.am:8091/40/index.m3u8
+#EXTINF:-1,Загородная жизнь
+http://hubtv.ru/index.php?stream=aHR0cDovLzE4NS41Ny42OC4zMy80MC9tcGVndHM=
+#EXTINF:-1,Загородная жизнь
+http://hubtv.ru/index.php?stream=aHR0cDovLzE4NS41Ny42OC4zMy80MC9pbmRleC5tM3U4
 #EXTINF:-1,Бобёр
-http://hubtv.ru/index.php?stream=aHR0cHM6Ly9mbHVzc29uaWMubWtwbmV0LnJ1L3R2LTMxOWNhZGIzZmZmNWZiM2UvdmlkZW8ubTN1OA==
-#EXTINF:-1,Ключ
-http://hubtv.ru/index.php?stream=aHR0cDovL2hsczEyNy5mcmVlb3R0LnRvcDo4MDgwL0tsdWNoL21vbm8ubTN1OA==
+http://cdntv.online/hls/k9nmfxjv5wyr/322.m3u8
+
+#EXTINF:-1,Смотрим 100% Ток-Шоу
+https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
 #EXTINF:-1,Смотрим 100% Факты
-https://stream.smotrim.ru/fasttv_hls/fasttv06/playlist_3.m3u8
-#EXTINF:-1 start-id=219,НТВ Стиль HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-219-0-str26631272-5-3119732613-1784598862-e128-60cSPf6PqBNTsuclmU58zufcQSvIxaYorYfPfKEGhEs/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
+https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 #EXTINF:-1,НТВ Стиль
 https://cdn.ntv.ru/th_style/index.m3u8
-#EXTINF:-1 start-id=7049,Женский журнал
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-7049-0-str26631272-5-3119732613-1784598924-e128-Vux0p5AdCecQ8cHi_rlR9n_SI-_2h7iMp2jbhFNyThs/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
 #EXTINF:-1,Неизвестная Россия
 https://cdn.ntv.ru/unknown_russia/index.m3u8
-#EXTINF:-1,Точка.РФ
-https://stream8.cinerama.uz/1222/playlist.m3u8
-#EXTINF:-1 start-id=186,RTG HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-186-0-str26631272-5-3119732613-1784598865-e128-N0AnZ6Pm2JnFWtsX01yhdrTpTg-3JeI-efEMxQCjxgw/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=106,RTG
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-106-0-str26631272-5-3119732613-1784598868-e128-tWPxkH6B-UHCQgCYOMW5vnBjHqF33rlOAK-gVIILsVw/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=4306,Наука
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-4306-0-str26631272-5-3119732613-1784598870-e128-HvWv8ii82_O2sEyvckc1OpiwhPLeEISSfEv3We6OBbY/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=988,Curiosity Stream
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-988-0-str26631272-5-3119732613-1784598873-e128-Oz4aIGHlGgH5lZs9L4GzDqMqhRUlq0qWHDNZPbNrJd4/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=374,Моя Планета
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-374-0-str26631272-5-3119732613-1784598876-e128-qNnT-OLwC_qO38nWJXVnlXxxYSi7Id0A5hjmd9bDioo/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=390,Живая Планета
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-390-0-str26631272-5-3119732613-1784598878-e128--jQxTW_R3OK7Zo6FhhG0pYfci2aneP4kfarO75PlGdI/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=273,История
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-273-0-str26631272-5-3119732613-1784598881-e128--f2rzEuVJhUHly-H5_sojbm5GJ4g3RgcDLVb-liRYKU/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=8733,Русская История
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-8733-0-str26631272-5-3119732613-1784598885-e128-4FjHAF2wNAwkE4dXF0sh1OcchmqfW-6aIMFbMV2x5YQ/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
+#EXTINF:-1,RTG
+http://hubtv.ru/index.php?stream=aHR0cDovL2FyYml0ZXIuYm9sc2hvZS50di8/cGF0aD1zdHJlYW1pbmcvcnRnLzcxL3R2cmVjL3BsYXlsaXN0Lm0zdTgmJndtc0F1dGhTaWduPWMyVnlkbVZ5WDNScGJXVTlNVEl2TVRZdk1qQXlOaUE0T2pRMU9qRTJJRkJOSm1oaGMyaGZkbUZzZFdVOU4zcFZiRzUyVUdsc2MxQm5XRVJHZUZsaVFrbzVVVDA5Sm5aaGJHbGtiV2x1ZFhSbGN6MDNNakFtYVdROU56YzM=
+#EXTINF:-1,Наука HD
+http://cdntv.online/hls/k9nmfxjv5wyr/343.m3u8
+#EXTINF:-1,Наука
+http://hubtv.ru/index.php?stream=aHR0cDovLzE3OC4xMzQuMS4xNTg6ODA4MS9uYXVrYS9pbmRleC5tM3U4
+#EXTINF:-1,Моя Планета HD
+http://cdntv.online/hls/k9nmfxjv5wyr/378.m3u8
+#EXTINF:-1,Моя Планета
+http://hubtv.ru/index.php?stream=aHR0cDovLzg1LjExNy42MS44NC9wbGFuZXRhL2luZGV4Lm0zdTg=
+#EXTINF:-1,Живая Планета
+http://cdntv.online/hls/k9nmfxjv5wyr/329.m3u8
+#EXTINF:-1,История
+http://cdntv.online/hls/k9nmfxjv5wyr/334.m3u8
 #EXTINF:-1,365 Дней
-https://stream8.cinerama.uz/1242/playlist.m3u8
+http://cdntv.online/hls/k9nmfxjv5wyr/294.m3u8
+
 #EXTINF:-1,Смотрим 100% Праздник
-https://stream.smotrim.ru/fasttv_hls/fasttv04/playlist_3.m3u8
-#EXTINF:-1 start-id=117,Сарафан
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-117-0-str26631272-5-3119732613-1784598887-e128-WrSSCS_-XU1DQinsmLP9UFpokeZWXf8kVcyOKYOwh7c/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
+https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
+#EXTINF:-1,Сарафан
+http://cdntv.online/hls/k9nmfxjv5wyr/179.m3u8
+#EXTINF:-1,Смотрим 100% К одному
+https://stream.smotrim.ru/hls3/fasttv08/playlist_3.m3u8
+
 #EXTINF:-1,Смотрим 100% Классика
-https://stream.smotrim.ru/fasttv_hls/fasttv03/playlist_3.m3u8
-#EXTINF:-1,BCU СССР HD
-http://103.163.132.53/iptv/3W9W7XEYC22NBD/11026/index.m3u
-#EXTINF:-1 start-id=4985,Мосфильм. Золотая Коллекция
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-4985-0-str26631272-5-3119732613-1784598890-e128-KGHawS4sj5wxKTlAm-Zxpai2gfkDJypkoEiWH5GBi4c/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=206,Ностальгия
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-206-0-str26631272-5-3119732613-1784598894-e128-JU9V3fMfX-oSAlwf1Oi5e2TlMLFhb5PYHHd4g--RfQs/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1,Ретро
-https://stream8.cinerama.uz/1047/playlist.m3u8
-#EXTINF:-1,Время
-http://hubtv.ru/index.php?stream=aHR0cDovLzQ2LjMyLjE3Ni41MC9WcmVteWEvaW5kZXgubTN1OA==
-#EXTINF:-1,Телекафе
-https://stream8.cinerama.uz/1035/playlist.m3u8
-#EXTINF:-1 start-id=5732,День Победы HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-5732-0-str26631272-5-3119732613-1784598897-e128-xCoxA3dA2AsFEEgSlIhfzGoPVo27ihUZFPkmRa6giZ8/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1,Победа
-http://hubtv.ru/index.php?stream=aHR0cDovLzE5My4yNS44LjU5OjgwMDAvdG9jaGth
-#EXTINF:-1 start-id=8666,Патриот
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-8666-0-str26631272-5-3119732613-1784598899-e128-VTKEHqOdA2ybejNuvLatZxiO589e2nb188FPVtTS8j8/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
+https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
+#EXTINF:-1,Смотрим 100% Горького
+https://stream.smotrim.ru/hls3/fasttv07/playlist_3.m3u8
+#EXTINF:-1,Мосфильм. Золотая Коллекция
+http://cdntv.online/hls/k9nmfxjv5wyr/1095.m3u8
+#EXTINF:-1,Мосфильм. Золотая Коллекция
+http://hubtv.ru/index.php?stream=aHR0cDovLzE4NS4xMjEuMS4xNjM6ODA4My9Nb3NmaWxtL2luZGV4Lm0zdTg=
+#EXTINF:-1,Любимое
+http://cdntv.online/hls/k9nmfxjv5wyr/1149.m3u8
 #EXTINF:-1,Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1,Классика кино
 http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
+#EXTINF:-1,Кино 1 Int
+http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1,Родное кино
-https://stream8.cinerama.uz/1052/playlist.m3u8
-#EXTINF:-1,Наше новое кино
-https://stream8.cinerama.uz/1051/playlist.m3u8
+http://cdntv.online/hls/k9nmfxjv5wyr/514.m3u8
+#EXTINF:-1,День Победы HD
+http://cdntv.online/hls/k9nmfxjv5wyr/907.m3u8
+#EXTINF:-1,Победа
+http://cdntv.online/hls/k9nmfxjv5wyr/379.m3u8
+#EXTINF:-1,Патриот
+http://cdntv.online/hls/k9nmfxjv5wyr/2070.m3u8
+#EXTINF:-1,Ностальгия
+http://cdntv.online/hls/k9nmfxjv5wyr/172.m3u8
+
 #EXTINF:-1,Первый канал (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R03_OTT_1TV_URAL_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Первый канал HD
 https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+
 #EXTINF:-1,Россия 1 (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_URAL_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Россия 1 (+2)
@@ -183,6 +150,7 @@ https://live.smotrim.ru/vgtrk/7/russia1-hd/index.m3u8
 https://live.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 (+9) HD
 https://live.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8
+
 #EXTINF:-1,Россия К (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_URAL_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Россия К HD
@@ -193,120 +161,84 @@ https://live.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
 https://live.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
 #EXTINF:-1,Россия К (+7) HD
 https://live.smotrim.ru/vgtrk/7/kultura-hd/index.m3u8
+
 #EXTINF:-1,Домашний (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R04_OTT_DOM_CHEL/variant.m3u8?version=2
 #EXTINF:-1,Смотрим 100% Любовь
-https://stream.smotrim.ru/fasttv_hls/fasttv01/playlist_3.m3u8
-#EXTINF:-1 start-id=326,Русский роман
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-326-0-str26631272-5-3119732613-1784598907-e128-tphNiphuBipD1dRlPm-k7HABKct9ZHKxo2rM3IrgYBQ/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=8257,VESNA
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-8257-0-str26631272-5-3119732613-1784598909-e128-ajYggsbTeM5hrvstut_WAo_7_1aWT7xeSg4AvDf3HoU/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1,Про Любовь
-http://hubtv.ru/index.php?stream=aHR0cDovL2hsczEyNy5mcmVlb3R0LnRvcDo4MDgwL1Byb0x1Ym92SEQvbW9uby5tM3U4
-#EXTINF:-1 start-id=2898,Star Cinema
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-2898-0-str26631272-5-3119732613-1784598913-e128-gPjJLeyyXk6-zXhpE7Iz7rIb4lBeixCRAZQM6HFS0Kc/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=2899,Star Family
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-2899-0-str26631272-5-3119732613-1784598916-e128-5XHZ4cE8kP4FCgTgo2UUCyIQazr4KvK2EUogqnE8nvQ/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=1592,Bolt
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-1592-0-str26631272-5-3119732613-1784598919-e128-Dt20vW5AXdECw5nUfJ5QmB_-Kcj7tlMpwjSWCxku6qY/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=204,Феникс кино
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-204-0-str26631272-5-3119732613-1784598922-e128-kgEOj_LftNoGLp1BNUzsosq2jfaQOmtobKApYZ2t9xk/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=5770,START Air
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-5770-0-str26631272-5-3119732613-1784598927-e128-qOztVBy4WGmmo2HYVORon5cBRjbjeHzDpWAE8vE47d4/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=5771,START World
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-5771-0-str26631272-5-3119732613-1784598929-e128-2xBB829QjC2qyOlJEBHnd4ru9klGgSQzYbChtMlLkoA/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=5568,Мир сериала
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-5568-0-str26631272-5-3119732613-1784598904-e128-LCmXBdpTZGPpEz18lOUc59HKJOItyT5E36r6rzHpvNw/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=3454,Русский Иллюзион
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-3454-0-str26631272-5-3119732613-1784598933-e128-SuLvcg70zGqKhEOEKQae-C-kSw2lcJsRWPxlkY4n-qA/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=4775,Наш Кинопоказ
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-4775-0-str26631272-5-3119732613-1784598936-e128-JhqQ8tHk5fj5hzZu9ZzGy78lhnd7UPzNxgCc4Xg5RO0/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=5552,Любимое кино
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-5552-0-str26631272-5-3119732613-1784598902-e128-XLX1YK44OAgWi2A4xmpK1J1wZiHtJuEwFjvecr_Bmr8/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1,TV1000 Русское
-https://stream8.cinerama.uz/1059/playlist.m3u8
-#EXTINF:-1,Дом Кино Премиум
-http://hubtv.ru/index.php?stream=aHR0cDovLzQ2LjMyLjE3Ni41MC9Eb21LaW5vUHJlbWl1bUhEL2luZGV4Lm0zdTg=
-#EXTINF:-1,Дом Кино
-https://s70378.cdn.ngenix.net/dom_kino/2/index.m3u8
-#EXTINF:-1,Дом Кино
-https://stream8.cinerama.uz/1054/playlist.m3u8
-#EXTINF:-1 start-id=495,Сапфир
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-495-0-str26631272-5-3119732613-1784598938-e128-TR_Mo8gRcldREaxXLDKpo7rZVHbhLHhdgrultRc3qnc/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=5899,Кинеко
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-5899-0-str26631272-5-3119732613-1784598941-e128-X7ZJUvE7djTt4vGqrJua6f-sYwIg9sw292D3Iy3ogWs/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1,Дорама
-https://stream8.cinerama.uz/1273/playlist.m3u8
-#EXTINF:-1 start-id=932,Bollywood HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-932-0-str26631272-5-3119732613-1784598944-e128-toIlbUhxUcJSs1lPBiIPqAmKbnZ0xNCPusRezWn91Ak/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=245,Индия
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-245-0-str26631272-5-3119732613-1784598947-e128-doNfBvosEFFwqihTfcYfbrw0ze13Pr1-iQYQq9yHDZ8/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1,Киносезон
-http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
+#EXTINF:-1,Русский роман HD
+http://cdntv.online/hls/k9nmfxjv5wyr/416.m3u8
+#EXTINF:-1,Русский роман
+http://hubtv.ru/index.php?stream=aHR0cDovL3ZvZC50dXZhLnJ1L3J1c3JvbWFuL2luZGV4Lm0zdTg=
+#EXTINF:-1,VESNA
+http://hubtv.ru/index.php?stream=aHR0cDovLzkxLjIwNS4xOTYuNzo4MDAwL3BsYXkvYTAzag==
+#EXTINF:-1,Про Любовь HD
+http://cdntv.online/hls/k9nmfxjv5wyr/1099.m3u8
+#EXTINF:-1,Романтичное HD
+http://cdntv.online/hls/k9nmfxjv5wyr/1028.m3u8
+#EXTINF:-1,Смотрим 100% Сериал
+https://stream.smotrim.ru/hls3/fasttv10/playlist_3.m3u8
+#EXTINF:-1,Star Cinema
+http://cdntv.online/hls/k9nmfxjv5wyr/2133.m3u8
 #EXTINF:-1,Star Cinema
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
+#EXTINF:-1,Star Family
+http://cdntv.online/hls/k9nmfxjv5wyr/2134.m3u8
+#EXTINF:-1,Bolt
+
+#EXTINF:-1,Феникс кино
+http://cdntv.online/hls/k9nmfxjv5wyr/515.m3u8
+
+#EXTINF:-1,START Air
+http://cdntv.online/hls/k9nmfxjv5wyr/1641.m3u8
+#EXTINF:-1,START World
+http://cdntv.online/hls/k9nmfxjv5wyr/2067.m3u8
+#EXTINF:-1,Мир сериала
+http://cdntv.online/hls/k9nmfxjv5wyr/127.m3u8
+#EXTINF:-1,Русский Иллюзион
+http://cdntv.online/hls/k9nmfxjv5wyr/138.m3u8
+#EXTINF:-1,Наш Кинопоказ
+http://cdntv.online/hls/k9nmfxjv5wyr/1026.m3u8
+#EXTINF:-1,TV1000 Русское
+http://hubtv.ru/index.php?stream=aHR0cDovLzIxMy45MS4xNzkuMjg6ODAwMC9wbGF5L2EwYng=
+#EXTINF:-1,Дом Кино Премиум
+http://cdntv.online/hls/k9nmfxjv5wyr/112.m3u8
+#EXTINF:-1,Дом Кино
+http://cdntv.online/hls/k9nmfxjv5wyr/111.m3u8
+#EXTINF:-1,Дом Кино
+http://hubtv.ru/index.php?stream=aHR0cDovLzE4NS4xMjEuMS4xNjM6ODA4My9Eb21LaW5vL2luZGV4Lm0zdTg=
+#EXTINF:-1,Наше новое кино
+http://cdntv.online/hls/k9nmfxjv5wyr/132.m3u8
+#EXTINF:-1,Киносезон
+http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+
 #EXTINF:-1,Экстра ТВ
 https://stitch.teletarget.ru/vintera/tvextra/index.m3u8
+
 #EXTINF:-1,НТВ (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R03_OTT_NTV_URAL_CHEL/variant.m3u8?version=2
 #EXTINF:-1,НТВ HD
 https://cdn2.ntv.ru/ntv0_hd/playlist.m3u8
+#EXTINF:-1,Смотрим Честный детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1,НТВ Право
 https://cdn.ntv.ru/th_pravo/index.m3u8
 #EXTINF:-1,Смотрим 100% Мужское
-https://stream.smotrim.ru/fasttv_hls/fasttv02/playlist_3.m3u8
-#EXTINF:-1 start-id=3143,НТВ Хит HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-3143-0-str26631272-5-3119732613-1784598950-e128-fm05VC15AMrMRrRX5d4zxgXVsNsQTfFjmZojystavSw/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
+https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
 #EXTINF:-1,НТВ Хит
 https://cdn.ntv.ru/th_hit/index.m3u8
-#EXTINF:-1 start-id=2622,НТВ Сериал HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://stream17.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-2622-0-str26631272-5-3119732613-1784598954-e128-L-IXHRUCRWmM0yHpPGG5uDfYo0pOosMjAnRG_Nac3fw/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
 #EXTINF:-1,НТВ Сериал
 https://cdn.ntv.ru/th_serial/index.m3u8
-#EXTINF:-1 start-id=281,Русский бестселлер
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec101.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-281-0-str26631272-5-3119732613-1784598955-e128-u8cmCjjmN_3Ks2rVmbV81SVKHLZeWg5CTc4OqUm9U_k/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
-#EXTINF:-1 start-id=282,Русский детектив
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)
-#EXTVLCOPT:http-referrer=https://start.ru/
-https://rec102.24h.tv/hlsjwt/72db04ff449ea94a328bca339b81e7f89addaa80-282-0-str26631272-5-3119732613-1784598959-e128--FzIqsgIWCmpWdmxm8panTWYOr9ldSeaidXxSg9AuCw/index.m3u8|User-Agent=Dalvik/2.1.0 (Linux; U; Android 10; Mi TV Box S Build/PI)&Referer=https://start.ru/&Origin=https://start.ru
+#EXTINF:-1,Русский бестселлер
+http://cdntv.online/hls/k9nmfxjv5wyr/135.m3u8
+#EXTINF:-1,Русский детектив
+http://cdntv.online/hls/k9nmfxjv5wyr/137.m3u8
+#EXTINF:-1,Время
+http://hubtv.ru/index.php?stream=aHR0cDovLzQ1LjExLjEzOS40Mzo4NTU1L3ZyZW15YS9pbmRleC5tM3U4
+#EXTINF:-1,Телекафе
+http://hubtv.ru/index.php?stream=aHR0cDovL2FyYml0ZXIuYm9sc2hvZS50di8/cGF0aD1zdHJlYW1pbmcvdGVsZWthZmUvNzEvdHZyZWMvcGxheWxpc3QubTN1OCYmd21zQXV0aFNpZ249YzJWeWRtVnlYM1JwYldVOU1USXZNVFl2TWpBeU5pQTRPalExT2pFMklGQk5KbWhoYzJoZmRtRnNkV1U5TjNwVmJHNTJVR2xzYzFCbldFUkdlRmxpUWtvNVVUMDlKblpoYkdsa2JXbHVkWFJsY3owM01qQW1hV1E5TnpjMw==
+
+
 #EXTINF:-1,ТВ3 (+2)
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R04_OTT_TV3_URAL_CHEL/variant.m3u8?version=2
 #EXTINF:-1 start-id=519,ТВ3 HD
@@ -378,7 +310,7 @@ https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_KARUSEL_CHEL/variant.m
 #EXTINF:-1,Солнце (+2)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/variant.m3u8?version=2
 #EXTINF:-1,Смотрим 100% Детское
-https://stream.smotrim.ru/fasttv_hls/fasttv05/playlist_3.m3u8
+https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 #EXTINF:-1,Неизвестная Планета
 http://stitch.teletarget.ru/vintera/neplaneta/index.m3u8
 #EXTINF:-1,Terra Incognita
